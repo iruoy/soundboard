@@ -2,6 +2,8 @@
   "$schema": "https://unpkg.com/wrangler/config-schema.json",
   "name": "soundboard",
   "compatibility_date": "2026-02-14",
+  // Lets branch builds run `wrangler preview`.
+  "previews": {},
   "assets": {
     "directory": "./dist",
   },

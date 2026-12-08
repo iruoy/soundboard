@@ -2,3 +2,8 @@
 # Cloudflare Workers Assets applies this file (and does not serve it as a page).
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
+
+# The hash allows the inline theme script in index.html and folder.html (see plugins/csp.test.ts).
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-2hZ3Rff6CZHAwc+prsrcl/lCAHFay5vjhQEstebFoZo='; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  Referrer-Policy: no-referrer
