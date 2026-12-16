@@ -193,8 +193,6 @@ catalogs:
 overrides:
   vite@*: npm:@voidzero-dev/vite-plus-core@8.4.4000
 
-packageExtensionsChecksum: sha256-xNXJoe/LWZHQMuW9DvRq7vAoP3hgHsiu6+3ydtNSXL8=
-
 importers:
 
   .:
@@ -203,8 +201,8 @@ importers:
         specifier: ^2.0.5
         version: 2.0.5(solid-js@2.0.5)
       geist:
-        specifier: ^1.9.2
-        version: 1.9.2
+        specifier: ^1.10.0
+        version: 1.10.0
       solid-js:
         specifier: ^2.0.5
         version: 2.0.5
@@ -1184,8 +1182,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  geist@1.9.2:
-    resolution: {integrity: sha512-UU1x2q5Khob0+i4csFvXk1Ki4DePdu7xISuXyEcj1tzQMg64oN7Kbuy4e5z5QhcUWbbvOMJNs3ZxYQqpsEMV3w==}
+  geist@1.10.0:
+    resolution: {integrity: sha512-se//HRh8eqvCv5jtWppNgmtAegg9tDHEfLJJcd7uJTDD0PLNwD3HcLQISGXzksmKGEEqSOK2mAxU3foHLI1fjQ==}
     peerDependencies:
       next: '>=13.2.0'
     peerDependenciesMeta:
@@ -2192,7 +2190,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  geist@1.9.2: {}
+  geist@1.10.0: {}
 
   is-what@4.1.16: {}
 
